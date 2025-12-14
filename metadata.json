@@ -1,0 +1,5 @@
+{
+  "name": "validação de senha",
+  "description": "A web application for students to register their account by setting a password after receiving an invitation link via email.",
+  "requestFramePermissions": []
+}
